@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Retrobox sign-in</title>
+<body style="background:#0c0817;color:#fff3d9;font:20px monospace;display:grid;place-items:center;min-height:90vh;margin:0;text-align:center;padding:16px">
+<p id="m">Passing your Apple sign-in to Retrobox...</p>
+<script>
+// Apple only returns to a secure website. This page hands the answer to the Retrobox app on this same computer
+// (127.0.0.1 never leaves your computer) and keeps nothing.
+(function(){var h=location.hash.slice(1)||location.search.slice(1),p=new URLSearchParams(h);
+ if(!p.get('state')){document.getElementById('m').textContent='This page finishes Apple sign-in for the Retrobox app. Start signing in from Retrobox.';return}
+ history.replaceState(null,'',location.pathname);location.replace('http://127.0.0.1:43821/callback#'+h)})();
+</script>
+<noscript><p>Turn on JavaScript to finish signing in to Retrobox.</p></noscript>
+</body></html>
