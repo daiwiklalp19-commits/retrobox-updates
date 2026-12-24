@@ -1,23 +1,23 @@
 {
  "tab": {
   "title": "Tabaqat: Bronze",
-  "version": "1.1",
-  "build": 2,
-  "size": 329238,
-  "sha256": "619accb9eb1f45858275e078f30f00ae2c59fc7e8ca137b66f95bee762bb8e17",
+  "version": "1.2",
+  "build": 3,
+  "size": 330051,
+  "sha256": "ee4123614e5507f3ef5e40619ecb75e206332ffada807b3442d14274490c6342",
   "parts": [
-   "tab-2-00.bin",
-   "tab-2-01.bin",
-   "tab-2-02.bin",
-   "tab-2-03.bin",
-   "tab-2-04.bin",
-   "tab-2-05.bin",
-   "tab-2-06.bin"
+   "tab-3-00.bin",
+   "tab-3-01.bin",
+   "tab-3-02.bin",
+   "tab-3-03.bin",
+   "tab-3-04.bin",
+   "tab-3-05.bin",
+   "tab-3-06.bin"
   ],
   "notes": [
-   "Space and the A button now work at every spot in Sarafa and the villages. Village houses no longer get in the way of the chiefs and boundary stones next to them.",
-   "If the game ever thinks it is still busy when nothing is on screen, it clears itself, so Space never stays dead.",
-   "Cleaner music: no more crackle, and every instrument is in tune."
+   "Space and the A button now work everywhere near the red arrow: once you are about two steps from what it points at, SPACE appears and pressing it does the task, whichever way you face.",
+   "Quests no longer point at a building plot that has not opened yet. Until Sarafa can build it, the arrow leads to what helps it grow, and the quest says what is missing.",
+   "The melody is back in tune with the chords in every song. The crackle stays."
   ]
  }
 }
