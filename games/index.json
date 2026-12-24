@@ -39,5 +39,24 @@
   "notes": [
    "Bonus Edition: Mr. Salmeron has a little more to say, if you are willing to listen."
   ]
+ },
+ "gsr": {
+  "title": "GSR '27",
+  "version": "1.1",
+  "build": 2,
+  "size": 273090,
+  "sha256": "987819f79bb4d0f2515c260536e62c708f641ccaee07f3a06ff43afb1a475b55",
+  "parts": [
+   "gsr-2-00.bin",
+   "gsr-2-01.bin",
+   "gsr-2-02.bin",
+   "gsr-2-03.bin",
+   "gsr-2-04.bin",
+   "gsr-2-05.bin"
+  ],
+  "notes": [
+   "Every player card now shows the player's nationality and country flag.",
+   "Choose your own nationality when you start a career, or any time from your own card. It stays Retrobox until you change it."
+  ]
  }
 }
