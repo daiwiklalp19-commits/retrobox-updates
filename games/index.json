@@ -19,5 +19,27 @@
    "Quests no longer point at a building plot that has not opened yet. Until Sarafa can build it, the arrow leads to what helps it grow, and the quest says what is missing.",
    "The melody is back in tune with the chords in every song. The crackle stays."
   ]
+ },
+ "t94": {
+  "title": "Tolerance '94",
+  "version": "1.1",
+  "build": 2,
+  "size": 348084,
+  "sha256": "866f8cfbfe58bfb8b1f5a494c063da704a55b1441407ad5d8da6779cbc02c13a",
+  "parts": [
+   "t94-2-00.bin",
+   "t94-2-01.bin",
+   "t94-2-02.bin",
+   "t94-2-03.bin",
+   "t94-2-04.bin",
+   "t94-2-05.bin",
+   "t94-2-06.bin",
+   "t94-2-07.bin"
+  ],
+  "notes": [
+   "Tolerance '94: Bonus Edition, for invited players. The same story and the same town, with three new people: Mr. Salmeron, Alan Shamayev and Dawuud Lalhazara. Choose it on the title screen and enter the email and password from your invitation.",
+   "Both editions are in the same cartridge, each with its own save. Switch between them on the title screen, or from Settings.",
+   "Space and the A button now work everywhere near the red arrow: once you are about two steps from what it points at, SPACE appears and pressing it does the task."
+  ]
  }
 }
