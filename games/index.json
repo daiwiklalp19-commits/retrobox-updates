@@ -1,0 +1,23 @@
+{
+ "tab": {
+  "title": "Tabaqat: Bronze",
+  "version": "1.1",
+  "build": 2,
+  "size": 329238,
+  "sha256": "619accb9eb1f45858275e078f30f00ae2c59fc7e8ca137b66f95bee762bb8e17",
+  "parts": [
+   "tab-2-00.bin",
+   "tab-2-01.bin",
+   "tab-2-02.bin",
+   "tab-2-03.bin",
+   "tab-2-04.bin",
+   "tab-2-05.bin",
+   "tab-2-06.bin"
+  ],
+  "notes": [
+   "Space and the A button now work at every spot in Sarafa and the villages. Village houses no longer get in the way of the chiefs and boundary stones next to them.",
+   "If the game ever thinks it is still busy when nothing is on screen, it clears itself, so Space never stays dead.",
+   "Cleaner music: no more crackle, and every instrument is in tune."
+  ]
+ }
+}
