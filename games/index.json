@@ -61,22 +61,22 @@
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.2",
-  "build": 3,
-  "size": 247356,
-  "sha256": "4b872cd004baf85ed8bc779bcf84acd5fd87eeed11dec81bc912ddf701052ad6",
+  "version": "1.3",
+  "build": 4,
+  "size": 249873,
+  "sha256": "6e6cce8e328ac34b9923b5751c8faafe2bf61e6887327025fe4962b0c3ce5793",
   "parts": [
-   "pdk-3-00.bin",
-   "pdk-3-01.bin",
-   "pdk-3-02.bin",
-   "pdk-3-03.bin",
-   "pdk-3-04.bin",
-   "pdk-3-05.bin"
+   "pdk-4-00.bin",
+   "pdk-4-01.bin",
+   "pdk-4-02.bin",
+   "pdk-4-03.bin",
+   "pdk-4-04.bin",
+   "pdk-4-05.bin"
   ],
   "notes": [
-   "Every Porsche is redrawn from its real length, height, wheelbase and wheel sizes, with its own windows, doors, intakes, lights, wings and wheels.",
-   "Brake calipers in each model's colours: red, yellow, acid green, Turbonite or black.",
-   "From behind, every car has its true width and height, its own tail lights, exhausts and diffuser."
+   "Overboost is now Sport Chrono: press boost to activate it, and the Sport Chrono stopwatch on the dash runs while it is on.",
+   "Every Porsche has its own interior in cockpit view: five dials in the 964 and RS 2.7, the 356's ivory wheel, the 992's curved cluster, GT wheels with the yellow top marker, and the Macan, Cayenne, Taycan and Panamera screens.",
+   "The Porsche EV League is all Porsche now: you race other Macans, Taycans and Cayenne Electrics."
   ],
   "store": {
    "title": "PDK Racing",
@@ -105,7 +105,7 @@
      "Dawuud Lalhazara, the scout in the red 1994 911 Turbo",
      "Two players on one screen, with two controllers or one keyboard",
      "Real Porsche cars, tracks and championships; every driver is made up",
-     "Chase or cockpit view, with each car's own dashboard, gearbox and engine sound",
+     "Chase or cockpit view, with each Porsche's own interior, gearbox and engine sound",
      "Crashes with smoke and fire, then you are back on track",
      "Battery, range and servicing for your own cars, and trade-ups to faster versions",
      "A weekly esports time attack and a world ranking with no end",
