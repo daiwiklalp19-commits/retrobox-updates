@@ -1,82 +1,92 @@
 {
  "tab": {
   "title": "Tabaqat: Bronze",
-  "version": "1.2",
-  "build": 3,
-  "size": 330051,
-  "sha256": "ee4123614e5507f3ef5e40619ecb75e206332ffada807b3442d14274490c6342",
+  "version": "1.3",
+  "build": 4,
+  "size": 338260,
+  "sha256": "77ef9dd06f37b119ae122595eb4c26e8b4151170282cc0dd77d32c8acf63b47a",
   "parts": [
-   "tab-3-00.bin",
-   "tab-3-01.bin",
-   "tab-3-02.bin",
-   "tab-3-03.bin",
-   "tab-3-04.bin",
-   "tab-3-05.bin",
-   "tab-3-06.bin"
+   "tab-4-00.bin",
+   "tab-4-01.bin",
+   "tab-4-02.bin",
+   "tab-4-03.bin",
+   "tab-4-04.bin",
+   "tab-4-05.bin",
+   "tab-4-06.bin"
   ],
   "notes": [
-   "Space and the A button now work everywhere near the red arrow: once you are about two steps from what it points at, SPACE appears and pressing it does the task, whichever way you face.",
-   "Quests no longer point at a building plot that has not opened yet. Until Sarafa can build it, the arrow leads to what helps it grow, and the quest says what is missing.",
-   "The melody is back in tune with the chords in every song. The crackle stays."
+   "Christmas in Sarafa Christmas Day only: it switches itself on every 25 December and back off at midnight.",
+   "Snow on the desert, and a traveller from the future brings the Christian message early. A giant tree with candles stands at the hearth in the heart of the kingdom.",
+   "Celebrate the old Syriac Orthodox way: light the Yaldo bonfire, sing the hymns and share the feast. Townspeople carry candles after dark. New music: Yaldo Night.",
+   "Party trick: scoop the snow off any panel to throw a snowball.",
+   "Map labels no longer sit on top of each other, and the city table fits on small phones."
   ]
  },
  "t94": {
   "title": "Tolerance '94",
-  "version": "1.4",
-  "build": 5,
-  "size": 359849,
-  "sha256": "81eeb6ef8de28197bb00f23eb6cd1b072584a5264cf71d585b981155c846c5cb",
+  "version": "1.5",
+  "build": 6,
+  "size": 367976,
+  "sha256": "a4b2818b0bbc2e3c00a0289470ec0bb3ce9b7ed1ae9cfdccc0241ef28f848339",
   "parts": [
-   "t94-5-00.bin",
-   "t94-5-01.bin",
-   "t94-5-02.bin",
-   "t94-5-03.bin",
-   "t94-5-04.bin",
-   "t94-5-05.bin",
-   "t94-5-06.bin",
-   "t94-5-07.bin"
+   "t94-6-00.bin",
+   "t94-6-01.bin",
+   "t94-6-02.bin",
+   "t94-6-03.bin",
+   "t94-6-04.bin",
+   "t94-6-05.bin",
+   "t94-6-06.bin",
+   "t94-6-07.bin"
   ],
   "notes": [
-   "Bonus Edition: Mr. Salmeron has a little more to say, if you are willing to listen."
+   "Christmas in Port Calder Christmas Day only: it switches itself on every 25 December and back off at midnight.",
+   "A giant Christmas tree stands in front of the Meridian clock. Find the Star of David to top it, then come back after dark to turn on the lights. Works in both the original and the Bonus Edition.",
+   "Snow on every street and roof, footprints, Santa hats for the townspeople and Jingle Bells in the square.",
+   "Party tricks: tap the tree to change the light patterns, and scoop the snow off any panel to throw a snowball.",
+   "The Use button and score labels now fit in Zulu, Tagalog and Malay on small phones."
   ]
  },
  "gsr": {
   "title": "GSR '27",
-  "version": "1.1",
-  "build": 2,
-  "size": 273090,
-  "sha256": "987819f79bb4d0f2515c260536e62c708f641ccaee07f3a06ff43afb1a475b55",
+  "version": "1.2",
+  "build": 3,
+  "size": 278300,
+  "sha256": "ae267d8ef30f7640e9393f6e12aca78b20fd11342d767809598be08d496288e8",
   "parts": [
-   "gsr-2-00.bin",
-   "gsr-2-01.bin",
-   "gsr-2-02.bin",
-   "gsr-2-03.bin",
-   "gsr-2-04.bin",
-   "gsr-2-05.bin"
+   "gsr-3-00.bin",
+   "gsr-3-01.bin",
+   "gsr-3-02.bin",
+   "gsr-3-03.bin",
+   "gsr-3-04.bin",
+   "gsr-3-05.bin"
   ],
   "notes": [
-   "Every player card now shows the player's nationality and country flag.",
-   "Choose your own nationality when you start a career, or any time from your own card. It stays Retrobox until you change it."
+   "Christmas at the club Christmas Day only: it switches itself on every 25 December and back off at midnight.",
+   "Every court is under snow, with a snowman beside it.",
+   "Exhibition matches are played with a big snowball instead of a tennis ball, with snow puffs on every bounce.",
+   "Party trick: snow collects on top of every panel. Scoop it up and throw it."
   ]
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.3",
-  "build": 4,
-  "size": 249873,
-  "sha256": "6e6cce8e328ac34b9923b5751c8faafe2bf61e6887327025fe4962b0c3ce5793",
+  "version": "1.4",
+  "build": 5,
+  "size": 259717,
+  "sha256": "9c02a1bac3fb02be4599911563008f064d204b46a13bae5145fcdf61622aaf36",
   "parts": [
-   "pdk-4-00.bin",
-   "pdk-4-01.bin",
-   "pdk-4-02.bin",
-   "pdk-4-03.bin",
-   "pdk-4-04.bin",
-   "pdk-4-05.bin"
+   "pdk-5-00.bin",
+   "pdk-5-01.bin",
+   "pdk-5-02.bin",
+   "pdk-5-03.bin",
+   "pdk-5-04.bin",
+   "pdk-5-05.bin"
   ],
   "notes": [
-   "Overboost is now Sport Chrono: press boost to activate it, and the Sport Chrono stopwatch on the dash runs while it is on.",
-   "Every Porsche has its own interior in cockpit view: five dials in the 964 and RS 2.7, the 356's ivory wheel, the 992's curved cluster, GT wheels with the yellow top marker, and the Macan, Cayenne, Taycan and Panamera screens.",
-   "The Porsche EV League is all Porsche now: you race other Macans, Taycans and Cayenne Electrics."
+   "Christmas in the garage Christmas Day only: it switches itself on every 25 December and back off at midnight.",
+   "Every track is under snow, so grip is low and all-wheel drive pays off. Snowmen and Christmas trees line the roads.",
+   "The whole team drinks hot chocolate in the garage. Raise a mug with them.",
+   "Christmas Snow Run: take your fastest AWD Porsche to the Weissach snowfield, leave the road and set snow records.",
+   "Party tricks: antlers for your car, a Jingle Bells horn on H, and snowballs from the top of any panel."
   ],
   "store": {
    "title": "PDK Racing",
