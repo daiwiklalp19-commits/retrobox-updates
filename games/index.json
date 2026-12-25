@@ -61,24 +61,22 @@
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.1",
-  "build": 2,
-  "size": 228348,
-  "sha256": "bc7b11c1493b9e6d4e1c25abfa24dd6459e72d3eaef483b9f9152cf3fc363eaf",
+  "version": "1.2",
+  "build": 3,
+  "size": 247356,
+  "sha256": "4b872cd004baf85ed8bc779bcf84acd5fd87eeed11dec81bc912ddf701052ad6",
   "parts": [
-   "pdk-2-00.bin",
-   "pdk-2-01.bin",
-   "pdk-2-02.bin",
-   "pdk-2-03.bin",
-   "pdk-2-04.bin"
+   "pdk-3-00.bin",
+   "pdk-3-01.bin",
+   "pdk-3-02.bin",
+   "pdk-3-03.bin",
+   "pdk-3-04.bin",
+   "pdk-3-05.bin"
   ],
   "notes": [
-   "Your own road car now races its real rivals first: a Macan meets the Audi Q6 e-tron, BMW iX3, Tesla Model Y and others, not sports cars.",
-   "The Macan has its real shape, and every car looks taller and truer from behind.",
-   "Electric cars show battery and range, and every car of yours needs charging and servicing in the garage.",
-   "Trade up to a faster version of your car, like a Macan 4S, in the garage.",
-   "Cars no longer drive through each other.",
-   "Chase or cockpit view, real gearboxes, new engine sounds, crashes with smoke and fire, and the new crest with a rearing horse."
+   "Every Porsche is redrawn from its real length, height, wheelbase and wheel sizes, with its own windows, doors, intakes, lights, wings and wheels.",
+   "Brake calipers in each model's colours: red, yellow, acid green, Turbonite or black.",
+   "From behind, every car has its true width and height, its own tail lights, exhausts and diffuser."
   ],
   "store": {
    "title": "PDK Racing",
