@@ -61,20 +61,24 @@
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.0",
-  "build": 1,
-  "size": 215100,
-  "sha256": "41e70714faad367225b6eb3a693d0d614f693b7cf56a47a242aee48ea7df6104",
+  "version": "1.1",
+  "build": 2,
+  "size": 228348,
+  "sha256": "bc7b11c1493b9e6d4e1c25abfa24dd6459e72d3eaef483b9f9152cf3fc363eaf",
   "parts": [
-   "pdk-1-00.bin",
-   "pdk-1-01.bin",
-   "pdk-1-02.bin",
-   "pdk-1-03.bin",
-   "pdk-1-04.bin"
+   "pdk-2-00.bin",
+   "pdk-2-01.bin",
+   "pdk-2-02.bin",
+   "pdk-2-03.bin",
+   "pdk-2-04.bin"
   ],
   "notes": [
-   "PDK Racing, Retrobox Series IV, is in the App Store.",
-   "The first Retrobox game for two players: race a friend on a split screen."
+   "Your own road car now races its real rivals first: a Macan meets the Audi Q6 e-tron, BMW iX3, Tesla Model Y and others, not sports cars.",
+   "The Macan has its real shape, and every car looks taller and truer from behind.",
+   "Electric cars show battery and range, and every car of yours needs charging and servicing in the garage.",
+   "Trade up to a faster version of your car, like a Macan 4S, in the garage.",
+   "Cars no longer drive through each other.",
+   "Chase or cockpit view, real gearboxes, new engine sounds, crashes with smoke and fire, and the new crest with a rearing horse."
   ],
   "store": {
    "title": "PDK Racing",
@@ -105,6 +109,7 @@
      "Real Porsche cars, tracks and championships; every driver is made up",
      "Chase or cockpit view, with each car's own dashboard, gearbox and engine sound",
      "Crashes with smoke and fire, then you are back on track",
+     "Battery, range and servicing for your own cars, and trade-ups to faster versions",
      "A weekly esports time attack and a world ranking with no end",
      "Find Juno the courier pigeon for a postcard"
     ],
