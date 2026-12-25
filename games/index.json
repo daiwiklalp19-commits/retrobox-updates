@@ -58,5 +58,248 @@
    "Every player card now shows the player's nationality and country flag.",
    "Choose your own nationality when you start a career, or any time from your own card. It stays Retrobox until you change it."
   ]
+ },
+ "pdk": {
+  "title": "PDK Racing",
+  "version": "1.0",
+  "build": 1,
+  "size": 215100,
+  "sha256": "41e70714faad367225b6eb3a693d0d614f693b7cf56a47a242aee48ea7df6104",
+  "parts": [
+   "pdk-1-00.bin",
+   "pdk-1-01.bin",
+   "pdk-1-02.bin",
+   "pdk-1-03.bin",
+   "pdk-1-04.bin"
+  ],
+  "notes": [
+   "PDK Racing, Retrobox Series IV, is in the App Store.",
+   "The first Retrobox game for two players: race a friend on a split screen."
+  ],
+  "store": {
+   "title": "PDK Racing",
+   "series": "Series IV",
+   "course": "Racing sim and esports",
+   "key": "pdkracing",
+   "lang": "pdk-lang",
+   "ends": 0,
+   "col": [
+    "#d6202a",
+    "#ffd23f",
+    "#16121e"
+   ],
+   "blurb": "Port Calder to Le Mans. A scout in a red 1994 911 Turbo signs you to race Porsches around the world, from club races to Formula E. Race a friend on a split screen.",
+   "tags": [
+    "2 players",
+    "Racing sim",
+    "Esports"
+   ],
+   "info": {
+    "age": "Ages 10 and up",
+    "players": "1 or 2 on one screen (split screen)",
+    "aud": "For racing and car fans. Not a study game: the first Retrobox racing sim, the second esports game after GSR '27, and the first you can play with a friend. An unofficial fan game, not made or endorsed by Porsche.",
+    "about": "You are 18, fresh licence in your pocket, the fastest kid at the Port Calder kart track, and you drive a Corolla. Then Dawuud Lalhazara turns up in the red 911 Turbo he has owned since 1994. He scouts drivers for Porsche. Fly to Stuttgart, meet the president, tour the museum, train at Weissach and sign your contract. Then race the world: club races, the Autobahn, Nürburgring lap records, a Porsche EV League, Historical Icons in the museum's cars, the Carrera Cup, Supercup, DTM, IMSA, WEC, Formula E and Le Mans. Spend your points on paint, wheels, interiors and upgrades, buy new cars from a base Macan up to the 919 Hybrid Evo, collect car cards, and climb a world ranking that never ends. There is a new esports time attack every week, and two players can race each other on one screen.",
+    "soul": [
+     "Dawuud Lalhazara, the scout in the red 1994 911 Turbo",
+     "Two players on one screen, with two controllers or one keyboard",
+     "Real Porsche cars, tracks and championships; every driver is made up",
+     "Chase or cockpit view, with each car's own dashboard, gearbox and engine sound",
+     "Crashes with smoke and fire, then you are back on track",
+     "A weekly esports time attack and a world ranking with no end",
+     "Find Juno the courier pigeon for a postcard"
+    ],
+    "need": 102400
+   },
+   "gsave": [
+    "pdkracing"
+   ],
+   "postcard": [
+    "Greetings from Zuffenhausen",
+    "Dawuud says the 964 is washed and ready."
+   ],
+   "trophies": {
+    "kart": [
+     "Kart Kid",
+     "Finish your first kart race in Port Calder."
+    ],
+    "signed": [
+     "Contract Signed",
+     "Sign your Porsche racing contract."
+    ],
+    "podium": [
+     "On the Box",
+     "Finish a race in the top three."
+    ],
+    "win": [
+     "First Win",
+     "Win a race."
+    ],
+    "v300": [
+     "Three Hundred",
+     "Reach 300 km/h on the Autobahn."
+    ],
+    "ring": [
+     "Green Hell",
+     "Finish a lap of the Nordschleife."
+    ],
+    "ev": [
+     "Volts",
+     "Win a Porsche EV League race."
+    ],
+    "hist": [
+     "Old School",
+     "Win a Historical Icons race."
+    ],
+    "lemans": [
+     "Le Mans",
+     "Finish the 24 Hours of Le Mans."
+    ],
+    "fe": [
+     "E-Prix",
+     "Win an E-Prix."
+    ],
+    "champ": [
+     "Champion",
+     "Win a championship."
+    ],
+    "duo": [
+     "Split Screen",
+     "Finish a two-player race."
+    ],
+    "top10": [
+     "Top Ten",
+     "Reach the top 10 of the world rankings."
+    ],
+    "cards": [
+     "Collector",
+     "Collect 25 car cards."
+    ],
+    "p919": [
+     "The 919",
+     "Add the 919 Hybrid Evo to your garage."
+    ]
+   },
+   "tracks": [
+    [
+     "menu",
+     "Zuffenhausen Nights"
+    ],
+    [
+     "race",
+     "Flat Out"
+    ],
+    [
+     "attack",
+     "Green Hell"
+    ],
+    [
+     "story",
+     "Port Calder Dawn"
+    ],
+    [
+     "garage",
+     "Torque Talk"
+    ],
+    [
+     "podium",
+     "Podium Lights"
+    ]
+   ],
+   "juke": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"></head><body><script>/* ---------- PDK Racing sound: synthwave chip music and race sounds, all synthesised ---------- */\nlet AC=null,musicBus,fxBus,noiseBuf;\nconst snd={music:true,fx:true,track:null,step:0,next:0,timer:0,vol:.5};\nconst rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));\nconst TUNES={\n menu:{name:'Zuffenhausen Nights',bpm:108,ch:[[45,57,60,64,67],[41,53,57,60,64],[43,55,59,62,67],[40,52,55,59,64]],mel:[76,0,0,79,0,76,74,0,72,0,74,0,76,0,0,0,81,0,0,79,0,76,0,74,76,0,0,72,0,0,0,0],arp:1},\n race:{name:'Flat Out',bpm:150,ch:[[40,52,55,59,64],[36,48,52,55,60],[38,50,54,57,62],[35,47,50,54,59]],mel:[76,0,79,0,83,0,79,0,81,0,79,76,0,74,0,0,76,0,79,0,84,0,83,81,79,0,76,0,74,0,71,0],hard:1,arp:1},\n attack:{name:'Green Hell',bpm:140,ch:[[38,50,57,62,65],[34,46,53,58,62],[36,48,55,60,64],[33,45,52,57,61]],mel:[74,0,0,77,0,81,0,77,76,0,74,0,72,0,73,0,74,0,0,77,0,81,0,84,82,0,81,0,77,0,0,0],hard:1},\n story:{name:'Port Calder Dawn',bpm:92,ch:[[48,55,60,64,67],[45,52,57,60,64],[41,53,57,60,65],[43,55,59,62,67]],mel:[72,0,0,74,76,0,79,0,76,0,74,0,72,0,0,0,69,0,0,72,74,0,76,0,74,0,72,0,71,0,0,0]},\n garage:{name:'Torque Talk',bpm:118,ch:[[41,53,57,60,63],[46,58,62,65,68],[43,55,58,62,65],[48,60,63,67,70]],mel:[0,72,0,75,0,77,75,0,72,0,70,0,72,0,0,0,0,77,0,79,0,80,79,0,77,0,75,0,72,0,0,0]},\n podium:{name:'Podium Lights',bpm:128,ch:[[48,55,60,64,67],[53,57,60,65,69],[50,57,62,65,69],[55,59,62,67,71]],mel:[79,0,79,81,83,0,84,0,83,0,81,0,79,0,0,0,76,0,79,0,81,0,83,84,86,0,84,0,83,0,0,0],arp:1}};\nconst hz=m=>440*2**((m-69)/12);\n// keep the tune on notes that fit the chord under it\nconst fitMel=(m,ch)=>{const pcs=ch.map(x=>x%12),p=m%12;if(pcs.includes(p))return m;const bad=pcs.some(c=>{const d=(p-c+12)%12;return d==1||d==11})||(p-pcs[0]+12)%12==6;if(!bad)return m;\n for(const d of[1,-1,2,-2]){if(pcs.includes((p+d+12)%12))return m+d}return m};\nfunction audioOn(){if(AC){AC.resume&&AC.resume();return}const A=window.AudioContext||window.webkitAudioContext;if(!A)return;try{AC=new A()}catch(e){return}\n const lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=3200;musicBus=AC.createGain();musicBus.gain.value=snd.music?snd.vol*.55:0;musicBus.connect(lp);lp.connect(AC.destination);fxBus=AC.createGain();fxBus.gain.value=snd.fx?.55*Math.max(.2,snd.vol*1.4):0;fxBus.connect(AC.destination);\n noiseBuf=AC.createBuffer(1,AC.sampleRate,AC.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;\n snd.next=AC.currentTime+.1;clearInterval(snd.timer);snd.timer=setInterval(tick,60)}\nfunction note(bus,type,f,t,d,v,det=0){const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;o.detune.value=det;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0005,t+d);o.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.05);return o}\nfunction hit(bus,t,d,v,f,type='highpass'){const s=AC.createBufferSource(),g=AC.createGain(),b=AC.createBiquadFilter();s.buffer=noiseBuf;b.type=type;b.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0005,t+d);s.connect(b);b.connect(g);g.connect(bus);s.start(t,Math.random()*.5);s.stop(t+d+.02)}\nfunction tick(){if(!AC||!snd.track||!snd.music||AC.state!='running')return;if(snd.next<AC.currentTime-.3)snd.next=AC.currentTime+.05;const K=TUNES[snd.track];\n while(snd.next<AC.currentTime+.22){const s=snd.step,q=60/K.bpm/4,t=snd.next,b=s%16,ch=K.ch[(s>>4)%4];\n  // pads\n  if(b==0)ch.slice(1).forEach((m,i)=>{note(musicBus,'sawtooth',hz(m),t+i*.01,q*14,.022,-7);note(musicBus,'triangle',hz(m),t+i*.01,q*14,.05,5)});\n  // driving bass in eighths\n  if(s%2==0)note(musicBus,K.hard?'square':'triangle',hz(ch[0]-(ch[0]>44?12:0)+(b%8==6?12:0)),t,q*1.6,K.hard?.07:.16);\n  // arpeggio\n  if(K.arp&&s%2==1)note(musicBus,'square',hz(ch[1+((s>>1)%4)]+12),t,q*.9,.022);\n  // drums\n  if(b%4==0){const o=note(musicBus,'sine',140,t,.2,.5);o.frequency.exponentialRampToValueAtTime(45,t+.14)}\n  if(b==4||b==12)hit(musicBus,t,.18,.22,1800,'bandpass');hit(musicBus,t,.035,s%2?.05:.08,8000);\n  const bar=(s>>4)%8,m0=K.mel[s%32];if(m0&&(bar%4!=3||K.hard)){const m=fitMel(m0,ch);note(musicBus,'square',hz(m),t,q*(K.hard?1.8:2.6),K.hard?.034:.042,rnd(-4,4));note(musicBus,'triangle',hz(m+12),t,q*1.2,.02)}\n  snd.step++;snd.next+=q}}\nfunction play(k){if(snd.track!=k){snd.track=k;snd.step=0;if(AC)snd.next=AC.currentTime+.12}deckUI()}\nfunction deckUI(){}\nfunction playTrack(k){if(TUNES[k])play(k)}\nconst SFX={\n tap(){note(fxBus,'square',520,AC.currentTime,.03,.05)},back(){note(fxBus,'square',330,AC.currentTime,.05,.05)},pop(){note(fxBus,'square',600,AC.currentTime,.03,.05);note(fxBus,'square',900,AC.currentTime+.03,.04,.04)},\n coin(){[84,88].forEach((m,i)=>note(fxBus,'square',hz(m),AC.currentTime+i*.06,.12,.07))},level(){[72,76,79,84].forEach((m,i)=>note(fxBus,'square',hz(m),AC.currentTime+i*.06,.12,.08))},\n ok(){note(fxBus,'square',660,AC.currentTime,.07,.09)},no(){[55,51].forEach((m,i)=>note(fxBus,'sawtooth',hz(m),AC.currentTime+i*.13,.2,.08))},\n beep(){note(fxBus,'square',440,AC.currentTime,.25,.1)},go(){note(fxBus,'square',880,AC.currentTime,.5,.12)},lap(){[79,84].forEach((m,i)=>note(fxBus,'square',hz(m),AC.currentTime+i*.08,.1,.07))},\n bump(){const t=AC.currentTime;hit(fxBus,t,.12,.5,400,'lowpass');note(fxBus,'square',90,t,.1,.12)},cheer(){hit(fxBus,AC.currentTime,1.2,.22,1200,'bandpass');hit(fxBus,AC.currentTime+.05,1,.15,2600,'bandpass')},\n flip(){hit(fxBus,AC.currentTime,.05,.12,3000,'bandpass');note(fxBus,'square',880,AC.currentTime+.02,.04,.04)},rev(){const t=AC.currentTime;const o=note(fxBus,'sawtooth',80,t,.6,.08);o.frequency.exponentialRampToValueAtTime(260,t+.4)},\n sting(){[64,67,71,76].forEach((m,i)=>note(fxBus,'square',hz(m),AC.currentTime+i*.05,.2,.08))},tick(){note(fxBus,'square',1200,AC.currentTime,.02,.04)}};\nconst sfx=(k,p)=>{if(AC&&snd.fx&&AC.state=='running')try{SFX[k](p)}catch(e){}};\nfunction setSound(){if(AC){musicBus.gain.value=snd.music?snd.vol*.55:0;fxBus.gain.value=snd.fx?.55*Math.max(.2,snd.vol*1.4):0}if(snd.music&&AC)snd.next=AC.currentTime+.05;deckUI()}\n\nfunction deckUI(){}\naddEventListener('message',e=>{const m=e.data||{};if(m.cmd=='play'){audioOn();snd.fx=false;snd.music=true;if(m.vol!=null)snd.vol=m.vol;setSound();play(m.k)}if(m.cmd=='stop'){snd.music=false;setSound()}if(m.cmd=='vol'){snd.vol=m.vol;setSound()}});</script></body></html>",
+   "cover": {
+    "pal": [
+     "#1a0f3a",
+     "#1a1420",
+     "#ffd23f",
+     "#fff6e0",
+     "#d6202a",
+     "#4a1846",
+     "#a8325a",
+     "#b74d55",
+     "#d07b4d",
+     "#e39d47",
+     "#f6c041",
+     "#cf7a4d",
+     "#aa3759",
+     "#d6874b",
+     "#fecf3f",
+     "#d6854b",
+     "#a93559",
+     "#b84f54",
+     "#f2b943",
+     "#eeb243",
+     "#b85154",
+     "#ab3858",
+     "#f3bc42",
+     "#aa3558",
+     "#ff6a5a",
+     "#ff8153",
+     "#ffd13f",
+     "#ff8253",
+     "#ffae47",
+     "#ffab48",
+     "#3c6556",
+     "#ffcb40",
+     "#466052",
+     "#58584d",
+     "#6b4f48",
+     "#7e4742",
+     "#a53537",
+     "#b82d32",
+     "#cb242c",
+     "#c9252d"
+    ],
+    "rows": [
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000111111111100000",
+     "0000000000000000000000000000000000000000000000001222222222210000",
+     "0000000000000000000000000000000000000000000000012343434333321000",
+     "0000000000000000000000000000000000000000000000012343434433321000",
+     "0000000000000000000000000000000000000000000000012434344333321000",
+     "0000000000000000000000000000000000000000000000012434344444421000",
+     "5555555555555555555555555555555555555555555555512112212221221555",
+     "5555555555555555555555555555555555555555555555512212211221121555",
+     "5555555555555555555555555555555555555555555555512112211221221555",
+     "5555555555555555555555555555555555555555555555512222211221121555",
+     "5555555555555555555555555555555555555555555555551222222222215555",
+     "5555555555555555555555555555555555555555555555551222222222215555",
+     "5555555555555555555555555555555555555555555555555222222222255555",
+     "5555555555555555555555555555555555555555555555555122222222155555",
+     "6666666666666666666666666666666666666666666666666666611666666666",
+     "6666666666666666666666666666666666666666789::9;76666666666666666",
+     "66666666666666666666666666666666666666<=>222222>?@66666666666666",
+     "6666666666666666666666666666666666666AB2222222222CD6666666666666",
+     "666666666666666666666666666666666666EF222222222222FG666666666666",
+     "66666666666666666666666666666666666HHHHHHHHHHHHHHHHHH66666666666",
+     "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHIJ22222222222222JKHHHHHHHHHHH",
+     "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHL2222222222222222MHHHHHHHHHHH",
+     "NNNNNHHHHHHHNNNNNHHHHHHHNNNNNHHHHHHHNNNNNHHHHHHHNNNNNHHHHHHHNNNN",
+     "NNNNNHNNNNNHNNNNNHNNNNNHNNNNNHNNNNNONNNNN2NNNNN2NNNNNHNNNNNHNNNN",
+     "NNNNNNNNNNNNNNNNNNPQRSTUVWTSRPNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+     "NNNNNNNNNNNNNNNNQU44WTR500STU4PNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+     "NNNNNNNNNNNQS447S00NPP00000000S7TPNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+     "NNNNNNNNNSU447700PNN0000000000057VRNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+     "44443333447H7444444444444444444447749333444433334444333344443333",
+     "111115T4474444444444444444444444444744V5111111111111111111111111",
+     "1111544H444444444444444444444444444447H44VUS55111111111111111111",
+     "1111744444444444444444444444444444444444444447727VT1111111111111",
+     "1111744444VTSV44444444444444444444444444VTSV44424774111111111111",
+     "11114TTTT511115TTTTTTTTTTTTTTTTTTTTTTTT511115TTTTT33111111111111",
+     "11114TTTT115Q11STTTTTTTTTTTTTTTTTTTTTTT115Q11STTTT33111111111111",
+     "1111111111930911111111111111111111111111930911111111111111111111",
+     "1111111111903011111111111111111111111111903011111111111111111111",
+     "1111111111Q33Q11111111111111111111111111Q33Q11111111111111111111",
+     "112222211111011C21111122222111112222211111011C211111222221111122",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111",
+     "1111111111111111111111111111111111111111111111111111111111111111"
+    ]
+   }
+  }
  }
 }
