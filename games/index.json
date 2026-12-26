@@ -303,17 +303,18 @@
  },
  "iron": {
   "title": "Ironwood Valley",
-  "version": "1.0",
-  "build": 1,
-  "size": 138574,
-  "sha256": "02c33069da83bc905fa5210a3ca527042b0b90ce72dd3f0a2533f54fd18c7e52",
+  "version": "1.1",
+  "build": 2,
+  "size": 138581,
+  "sha256": "188cd6b09c38ac7e228750db3fd8cef1f28237142590f93868a57bc2786119ea",
   "parts": [
-   "iron-1-00.bin",
-   "iron-1-01.bin",
-   "iron-1-02.bin"
+   "iron-2-00.bin",
+   "iron-2-01.bin",
+   "iron-2-02.bin"
   ],
   "notes": [
-   "Ironwood Valley, Retrobox Series V: a mature satire across two centuries. Every person, company, school and place in it is made up."
+   "The heir to the Sterling fortune is now Max Sterling. He kept the family name. And the money. And the habits.",
+   "President Truman Scott joins the story, along with a very generous campaign donation."
   ],
   "store": {
    "title": "Ironwood Valley",
@@ -394,7 +395,7 @@
     ],
     "run": [
      "Run, Alex, Run",
-     "Outrun Chip Vantage and his security to Stanbridge."
+     "Outrun Max Sterling and his security to Stanbridge."
     ],
     "ghost": [
      "Ghost of the Quad",
