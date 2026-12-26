@@ -303,19 +303,19 @@
  },
  "iron": {
   "title": "Ironwood Valley",
-  "version": "1.2",
-  "build": 3,
-  "size": 139158,
-  "sha256": "af98642af3e71aa66b45f8fbad634cdca451d40679f6cadb1084eaaf92a9d758",
+  "version": "1.3",
+  "build": 4,
+  "size": 161632,
+  "sha256": "539f16258177ef87846b34222f73337200a27de44b23eec62848661c934fe8c6",
   "parts": [
-   "iron-3-00.bin",
-   "iron-3-01.bin",
-   "iron-3-02.bin"
+   "iron-4-00.bin",
+   "iron-4-01.bin",
+   "iron-4-02.bin",
+   "iron-4-03.bin"
   ],
   "notes": [
-   "Fixed: leaving home in Act III dropped you inside the house wall in the Valley, so you were stuck. Lou’s Pawn and the library doors had the same problem. If your save is stuck, it frees itself when you continue.",
-   "Fixed: pressing a button just as a scene started could freeze the game.",
-   "Easier: the chase is slower, and after three catches the Narrator offers to skip ahead. In the argument with Max, a hint comes after two wrong answers. The yellow arrow always points at the right person."
+   "New: the Uncut edition, for adults only (18+). Unbleeped, rougher, with extra painted scenes. It opens with an unlock code, and a disclaimer comes first every session. Codes aren’t on sale yet. The standard edition is unchanged.",
+   "The help screen fits better on phones."
   ],
   "store": {
    "title": "Ironwood Valley",
