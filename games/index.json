@@ -1,79 +1,78 @@
 {
  "tab": {
   "title": "Tabaqat: Bronze",
-  "version": "1.4",
-  "build": 5,
-  "size": 344336,
-  "sha256": "272838e910a77aff2d0b5317a30e6108135ca1a8bea948904b6933c9000dbb64",
+  "version": "1.5",
+  "build": 6,
+  "size": 344500,
+  "sha256": "15d019ab6e4a69db44b9e562babc6895fbfac5cf075249cad3cbe79bd99893e6",
   "parts": [
-   "tab-5-00.bin",
-   "tab-5-01.bin",
-   "tab-5-02.bin",
-   "tab-5-03.bin",
-   "tab-5-04.bin",
-   "tab-5-05.bin",
-   "tab-5-06.bin",
-   "tab-5-07.bin"
+   "tab-6-00.bin",
+   "tab-6-01.bin",
+   "tab-6-02.bin",
+   "tab-6-03.bin",
+   "tab-6-04.bin",
+   "tab-6-05.bin",
+   "tab-6-06.bin",
+   "tab-6-07.bin"
   ],
   "notes": [
-   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
+   "When Christmas Day ends on your device, the game saves and goes straight back to normal, even if it was left open."
   ]
  },
  "t94": {
   "title": "Tolerance '94",
-  "version": "1.6",
-  "build": 7,
-  "size": 377644,
-  "sha256": "38f4aa0605bd2920214b0501216a827a3b7c6cf9e1eb851d76902d6fedf126a4",
+  "version": "1.7",
+  "build": 8,
+  "size": 377825,
+  "sha256": "8a9eca5878d06b54151c8aa68104971c4333f1d89f145e449288a59a2f4eb90d",
   "parts": [
-   "t94-7-00.bin",
-   "t94-7-01.bin",
-   "t94-7-02.bin",
-   "t94-7-03.bin",
-   "t94-7-04.bin",
-   "t94-7-05.bin",
-   "t94-7-06.bin",
-   "t94-7-07.bin"
+   "t94-8-00.bin",
+   "t94-8-01.bin",
+   "t94-8-02.bin",
+   "t94-8-03.bin",
+   "t94-8-04.bin",
+   "t94-8-05.bin",
+   "t94-8-06.bin",
+   "t94-8-07.bin"
   ],
   "notes": [
-   "Christmas music: the Port Calder radio now plays a full medley of famous carols, from Jingle Bells and Deck the Halls to Silent Night and Carol of the Bells. The tape deck shows which one is on.",
-   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
+   "When Christmas Day ends on your device, the game saves and goes straight back to normal, even if it was left open."
   ]
  },
  "gsr": {
   "title": "GSR '27",
-  "version": "1.3",
-  "build": 4,
-  "size": 284300,
-  "sha256": "2099559a9499072467eb06ebaffed5cbdda136f9966502c4530b12ae808a56e2",
+  "version": "1.4",
+  "build": 5,
+  "size": 284482,
+  "sha256": "ed1dba1e80e2dfcf23184217dfada806857531b2f4825a84031179be6d8a1cf8",
   "parts": [
-   "gsr-4-00.bin",
-   "gsr-4-01.bin",
-   "gsr-4-02.bin",
-   "gsr-4-03.bin",
-   "gsr-4-04.bin",
-   "gsr-4-05.bin"
+   "gsr-5-00.bin",
+   "gsr-5-01.bin",
+   "gsr-5-02.bin",
+   "gsr-5-03.bin",
+   "gsr-5-04.bin",
+   "gsr-5-05.bin"
   ],
   "notes": [
-   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
+   "When Christmas Day ends on your device, the game saves and goes straight back to normal, even if it was left open."
   ]
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.5",
-  "build": 6,
-  "size": 266098,
-  "sha256": "3eb8d5bb83fb327c55ec08b9940d36d9e5e975534fbbe33a929ae73d8742958c",
+  "version": "1.6",
+  "build": 7,
+  "size": 266271,
+  "sha256": "0a6051bd1f2b00327ea301527fe72290d13835d6f747d772a79159cdecbdd097",
   "parts": [
-   "pdk-6-00.bin",
-   "pdk-6-01.bin",
-   "pdk-6-02.bin",
-   "pdk-6-03.bin",
-   "pdk-6-04.bin",
-   "pdk-6-05.bin"
+   "pdk-7-00.bin",
+   "pdk-7-01.bin",
+   "pdk-7-02.bin",
+   "pdk-7-03.bin",
+   "pdk-7-04.bin",
+   "pdk-7-05.bin"
   ],
   "notes": [
-   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
+   "When Christmas Day ends on your device, the game saves and goes straight back to normal, even if it was left open."
   ],
   "store": {
    "title": "PDK Racing",
