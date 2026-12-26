@@ -303,19 +303,20 @@
  },
  "iron": {
   "title": "Ironwood Valley",
-  "version": "1.3",
-  "build": 4,
-  "size": 161632,
-  "sha256": "539f16258177ef87846b34222f73337200a27de44b23eec62848661c934fe8c6",
+  "version": "1.4",
+  "build": 5,
+  "size": 167233,
+  "sha256": "f509cc78ac92777f84ffbf7fee69892d96bbd177f3ec2f54e502d712bb2c5d05",
   "parts": [
-   "iron-4-00.bin",
-   "iron-4-01.bin",
-   "iron-4-02.bin",
-   "iron-4-03.bin"
+   "iron-5-00.bin",
+   "iron-5-01.bin",
+   "iron-5-02.bin",
+   "iron-5-03.bin"
   ],
   "notes": [
-   "New: the Uncut edition, for adults only (18+). Unbleeped, rougher, with extra painted scenes. It opens with an unlock code, and a disclaimer comes first every session. Codes aren’t on sale yet. The standard edition is unchanged.",
-   "The help screen fits better on phones."
+   "Dawuud Lalhazara, from Tolerance ’94 and PDK Racing, is now the master debater who finds talent: Northbridge graduate, ex-Porsche Motorsport, game developer, red 1994 911 Turbo. He asks Alex to read The Goat in the Coat.",
+   "New finale: President Truman Scott resigns in tears and Yung Gigabyte becomes president. The children of Kolba go to school and build AI that helps people.",
+   "Back at headquarters, EcoGTT replaces ChadGTT, Arthur Cratchit’s portrait goes up, and Dev comes clean. Then the whole Valley throws a party and a parade."
   ],
   "store": {
    "title": "Ironwood Valley",
