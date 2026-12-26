@@ -1,92 +1,79 @@
 {
  "tab": {
   "title": "Tabaqat: Bronze",
-  "version": "1.3",
-  "build": 4,
-  "size": 338260,
-  "sha256": "77ef9dd06f37b119ae122595eb4c26e8b4151170282cc0dd77d32c8acf63b47a",
+  "version": "1.4",
+  "build": 5,
+  "size": 344336,
+  "sha256": "272838e910a77aff2d0b5317a30e6108135ca1a8bea948904b6933c9000dbb64",
   "parts": [
-   "tab-4-00.bin",
-   "tab-4-01.bin",
-   "tab-4-02.bin",
-   "tab-4-03.bin",
-   "tab-4-04.bin",
-   "tab-4-05.bin",
-   "tab-4-06.bin"
+   "tab-5-00.bin",
+   "tab-5-01.bin",
+   "tab-5-02.bin",
+   "tab-5-03.bin",
+   "tab-5-04.bin",
+   "tab-5-05.bin",
+   "tab-5-06.bin",
+   "tab-5-07.bin"
   ],
   "notes": [
-   "Christmas in Sarafa Christmas Day only: it switches itself on every 25 December and back off at midnight.",
-   "Snow on the desert, and a traveller from the future brings the Christian message early. A giant tree with candles stands at the hearth in the heart of the kingdom.",
-   "Celebrate the old Syriac Orthodox way: light the Yaldo bonfire, sing the hymns and share the feast. Townspeople carry candles after dark. New music: Yaldo Night.",
-   "Party trick: scoop the snow off any panel to throw a snowball.",
-   "Map labels no longer sit on top of each other, and the city table fits on small phones."
+   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
   ]
  },
  "t94": {
   "title": "Tolerance '94",
-  "version": "1.5",
-  "build": 6,
-  "size": 367976,
-  "sha256": "a4b2818b0bbc2e3c00a0289470ec0bb3ce9b7ed1ae9cfdccc0241ef28f848339",
+  "version": "1.6",
+  "build": 7,
+  "size": 377644,
+  "sha256": "38f4aa0605bd2920214b0501216a827a3b7c6cf9e1eb851d76902d6fedf126a4",
   "parts": [
-   "t94-6-00.bin",
-   "t94-6-01.bin",
-   "t94-6-02.bin",
-   "t94-6-03.bin",
-   "t94-6-04.bin",
-   "t94-6-05.bin",
-   "t94-6-06.bin",
-   "t94-6-07.bin"
+   "t94-7-00.bin",
+   "t94-7-01.bin",
+   "t94-7-02.bin",
+   "t94-7-03.bin",
+   "t94-7-04.bin",
+   "t94-7-05.bin",
+   "t94-7-06.bin",
+   "t94-7-07.bin"
   ],
   "notes": [
-   "Christmas in Port Calder Christmas Day only: it switches itself on every 25 December and back off at midnight.",
-   "A giant Christmas tree stands in front of the Meridian clock. Find the Star of David to top it, then come back after dark to turn on the lights. Works in both the original and the Bonus Edition.",
-   "Snow on every street and roof, footprints, Santa hats for the townspeople and Jingle Bells in the square.",
-   "Party tricks: tap the tree to change the light patterns, and scoop the snow off any panel to throw a snowball.",
-   "The Use button and score labels now fit in Zulu, Tagalog and Malay on small phones."
+   "Christmas music: the Port Calder radio now plays a full medley of famous carols, from Jingle Bells and Deck the Halls to Silent Night and Carol of the Bells. The tape deck shows which one is on.",
+   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
   ]
  },
  "gsr": {
   "title": "GSR '27",
-  "version": "1.2",
-  "build": 3,
-  "size": 278300,
-  "sha256": "ae267d8ef30f7640e9393f6e12aca78b20fd11342d767809598be08d496288e8",
+  "version": "1.3",
+  "build": 4,
+  "size": 284300,
+  "sha256": "2099559a9499072467eb06ebaffed5cbdda136f9966502c4530b12ae808a56e2",
   "parts": [
-   "gsr-3-00.bin",
-   "gsr-3-01.bin",
-   "gsr-3-02.bin",
-   "gsr-3-03.bin",
-   "gsr-3-04.bin",
-   "gsr-3-05.bin"
+   "gsr-4-00.bin",
+   "gsr-4-01.bin",
+   "gsr-4-02.bin",
+   "gsr-4-03.bin",
+   "gsr-4-04.bin",
+   "gsr-4-05.bin"
   ],
   "notes": [
-   "Christmas at the club Christmas Day only: it switches itself on every 25 December and back off at midnight.",
-   "Every court is under snow, with a snowman beside it.",
-   "Exhibition matches are played with a big snowball instead of a tennis ball, with snow puffs on every bounce.",
-   "Party trick: snow collects on top of every panel. Scoop it up and throw it."
+   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
   ]
  },
  "pdk": {
   "title": "PDK Racing",
-  "version": "1.4",
-  "build": 5,
-  "size": 259717,
-  "sha256": "9c02a1bac3fb02be4599911563008f064d204b46a13bae5145fcdf61622aaf36",
+  "version": "1.5",
+  "build": 6,
+  "size": 266098,
+  "sha256": "3eb8d5bb83fb327c55ec08b9940d36d9e5e975534fbbe33a929ae73d8742958c",
   "parts": [
-   "pdk-5-00.bin",
-   "pdk-5-01.bin",
-   "pdk-5-02.bin",
-   "pdk-5-03.bin",
-   "pdk-5-04.bin",
-   "pdk-5-05.bin"
+   "pdk-6-00.bin",
+   "pdk-6-01.bin",
+   "pdk-6-02.bin",
+   "pdk-6-03.bin",
+   "pdk-6-04.bin",
+   "pdk-6-05.bin"
   ],
   "notes": [
-   "Christmas in the garage Christmas Day only: it switches itself on every 25 December and back off at midnight.",
-   "Every track is under snow, so grip is low and all-wheel drive pays off. Snowmen and Christmas trees line the roads.",
-   "The whole team drinks hot chocolate in the garage. Raise a mug with them.",
-   "Christmas Snow Run: take your fastest AWD Porsche to the Weissach snowfield, leave the road and set snow records.",
-   "Party tricks: antlers for your car, a Jingle Bells horn on H, and snowballs from the top of any panel."
+   "Santa and his reindeer fly by much more often today: the first visit comes about 25 seconds into play, then every one to two minutes. Click the sleigh or press G to catch it."
   ],
   "store": {
    "title": "PDK Racing",
