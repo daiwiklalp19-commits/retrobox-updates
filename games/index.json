@@ -303,18 +303,19 @@
  },
  "iron": {
   "title": "Ironwood Valley",
-  "version": "1.1",
-  "build": 2,
-  "size": 138581,
-  "sha256": "188cd6b09c38ac7e228750db3fd8cef1f28237142590f93868a57bc2786119ea",
+  "version": "1.2",
+  "build": 3,
+  "size": 139158,
+  "sha256": "af98642af3e71aa66b45f8fbad634cdca451d40679f6cadb1084eaaf92a9d758",
   "parts": [
-   "iron-2-00.bin",
-   "iron-2-01.bin",
-   "iron-2-02.bin"
+   "iron-3-00.bin",
+   "iron-3-01.bin",
+   "iron-3-02.bin"
   ],
   "notes": [
-   "The heir to the Sterling fortune is now Max Sterling. He kept the family name. And the money. And the habits.",
-   "President Truman Scott joins the story, along with a very generous campaign donation."
+   "Fixed: leaving home in Act III dropped you inside the house wall in the Valley, so you were stuck. Lou’s Pawn and the library doors had the same problem. If your save is stuck, it frees itself when you continue.",
+   "Fixed: pressing a button just as a scene started could freeze the game.",
+   "Easier: the chase is slower, and after three catches the Narrator offers to skip ahead. In the argument with Max, a hint comes after two wrong answers. The yellow arrow always points at the right person."
   ],
   "store": {
    "title": "Ironwood Valley",
